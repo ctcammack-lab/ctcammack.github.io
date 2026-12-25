@@ -14,12 +14,14 @@
 <meta property="og:title" content="Business Attorney &amp; Outside General Counsel in Raleigh, NC | C. Todd Cammack">
 <meta property="og:description" content="Outside general counsel, corporate and commercial real estate representation, and strategic advisory for business owners and executives across North Carolina.">
 <meta property="og:url" content="https://www.ctcammacklaw.com/">
-<meta property="og:image" content="https://www.ctcammacklaw.com/todd-cammack.jpg">
+<meta property="og:image" content="https://www.ctcammacklaw.com/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Business Attorney &amp; Outside General Counsel in Raleigh, NC | C. Todd Cammack">
 <meta name="twitter:description" content="Outside general counsel, corporate and commercial real estate representation, and strategic advisory for business owners and executives across North Carolina.">
-<meta name="twitter:image" content="https://www.ctcammacklaw.com/todd-cammack.jpg">
+<meta name="twitter:image" content="https://www.ctcammacklaw.com/share-card.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,10 +53,10 @@
         "@type": "OfferCatalog",
         "name": "Practice Areas",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Strategic Advisory & Consulting", "url": "https://www.ctcammacklaw.com/#areas" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Outside General Counsel", "url": "https://www.ctcammacklaw.com/#areas" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corporate & Business Law", "url": "https://www.ctcammacklaw.com/#areas" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Real Estate", "url": "https://www.ctcammacklaw.com/#areas" } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Strategic Advisory & Consulting", "url": "https://www.ctcammacklaw.com/strategic-advisory" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Outside General Counsel", "url": "https://www.ctcammacklaw.com/outside-general-counsel" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corporate & Business Law", "url": "https://www.ctcammacklaw.com/corporate-business-law" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Real Estate", "url": "https://www.ctcammacklaw.com/commercial-real-estate" } }
         ]
       }
     },
@@ -914,9 +916,37 @@
     .footer-inner { flex-direction: column; }
     .footer-right { text-align: left; }
   }
+
+  /* ---- DEC 2026 REFINEMENTS ---- */
+  [id] { scroll-margin-top: 84px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 16px; top: 16px; z-index: 200; background: var(--green); color: var(--cream); padding: 12px 18px; }
+  .testimonial-quote { font-family: 'EB Garamond', serif; font-size: clamp(21px, 1.8vw, 24px); }
+  .area { display: flex; flex-direction: column; }
+  .area h3 a { color: inherit; text-decoration: none; }
+  .area h3 a::after { content: ''; position: absolute; inset: 0; }
+  .area-more { margin-top: auto; padding-top: 20px; font-family: 'Work Sans', sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--oxblood); }
+  .contact-note-wrap { display: grid; grid-template-columns: 1fr 1.25fr; gap: 72px; align-items: start; }
+  .contact-note-wrap .contact-form-wrap { margin-top: 0; max-width: none; }
+  .cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
+  .footer-services { margin: 0 0 26px; display: flex; flex-wrap: wrap; gap: 6px 26px; }
+  .footer-services a { color: rgba(244, 238, 226, 0.8); text-decoration: none; padding: 6px 0; font-size: 13px; }
+  .footer-services a:hover { color: var(--gold-light); }
+  footer { color: rgba(244, 238, 226, 0.66); }
+  @media (max-width: 860px) {
+    .contact-note-wrap { grid-template-columns: 1fr; gap: 44px; }
+    .cf-row { grid-template-columns: 1fr; }
+    .contact-grid { gap: 32px; }
+    .practice, .areas, .about, .contact { padding-top: 72px; padding-bottom: 72px; }
+    .nav-links a { padding: 10px 0; }
+  }
+  @media (max-width: 380px) { .nav-brand { display: none; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <!-- =====================================================================
      REUSABLE SVG DEFINITIONS
@@ -1048,7 +1078,7 @@
     <div class="masthead-content">
       <svg class="masthead-monogram"><use href="#monogram"/></svg>
       <div class="masthead-text">
-        <p class="masthead-firm">The Law Offices of C. Todd Cammack,&nbsp;<span class="pllc">PLLC</span></p>
+        <p class="masthead-firm">The Law Offices of C.&nbsp;Todd&nbsp;Cammack,&nbsp;<span class="pllc">PLLC</span></p>
         <div class="masthead-tag">Attorney &amp; Counselor at Law · Raleigh, North Carolina</div>
       </div>
     </div>
@@ -1066,7 +1096,7 @@
       </span>
     </a>
     <div class="nav-links">
-      <a href="#practice">Practice</a>
+      <a href="#practice">Approach</a>
       <a href="#areas">Services</a>
       <a href="#about">Attorney</a>
       <a href="#contact">Contact</a>
@@ -1077,6 +1107,7 @@
 <!-- =====================================================================
      HERO
 ===================================================================== -->
+<main id="main">
 <header class="hero">
   <div class="wrap">
     <div class="hero-inner">
@@ -1106,12 +1137,12 @@
 
     <div class="practice-grid">
       <div>
-        <div class="section-num">01 — Approach</div>
+        <div class="section-num">01 · Approach</div>
         <h2 class="section-title">A focused practice.<br><em>Measured counsel.</em></h2>
       </div>
       <div class="practice-copy">
-        <p>We represent businesses across a wide range of industries and sizes — from formation and financing through operations, transactions, and expansion. Alongside traditional legal representation, we provide strategic advisory counsel to executives and leadership teams on matters that span legal, business, and market dimensions.</p>
-        <p>The work centers on avoiding problems through careful planning and well-drafted contracts, and on resolving them efficiently when they arise. We evaluate outcomes, educate clients to support informed decisions, and build strategies around the client's actual goals — not the ones lawyers are often tempted to substitute.</p>
+        <p>We represent businesses across a wide range of industries and sizes, from formation and financing through operations, transactions, and expansion. Alongside traditional legal representation, we provide strategic advisory counsel to executives and leadership teams on matters that span legal, business, and market dimensions.</p>
+        <p>The work centers on avoiding problems through careful planning and well-drafted contracts, and on resolving them efficiently when they arise. We evaluate outcomes, educate clients to support informed decisions, and build strategies around the client's actual goals, not the ones lawyers are often tempted to substitute.</p>
         <p>When a matter calls for specialized expertise, we collaborate with outside consultants, accountants, and co-counsel. We consider the client relationship itself to be part of the work product.</p>
       </div>
     </div>
@@ -1123,32 +1154,36 @@
 ===================================================================== -->
 <section class="areas" id="areas">
   <div class="wrap">
-    <div class="section-num">02 — Services</div>
+    <div class="section-num">02 · Services</div>
     <h2 class="section-title">Practice <em>areas.</em></h2>
     <div class="areas-grid">
       <div class="area">
         <svg class="area-icon"><use href="#icon-compass"/></svg>
         <div class="area-num">I. Advisory</div>
-        <h3>Strategic Advisory &amp; Consulting</h3>
+        <h3><a href="/strategic-advisory">Strategic Advisory &amp; Consulting</a></h3>
         <p>Counsel to senior leadership on corporate strategy, communications, regulatory positioning, and commercial initiatives. Engagements range from discrete advisory projects to ongoing roles supporting executive teams through complex transitions and market shifts.</p>
+        <span class="area-more" aria-hidden="true">Read more →</span>
       </div>
       <div class="area">
         <svg class="area-icon"><use href="#icon-quill"/></svg>
         <div class="area-num">II. Counsel</div>
-        <h3>Outside General Counsel</h3>
-        <p>Day-to-day legal support for companies without in-house counsel — vendor and customer agreements, employment documentation, compliance review, and the routine matters that keep a business moving forward.</p>
+        <h3><a href="/outside-general-counsel">Outside General Counsel</a></h3>
+        <p>Day-to-day legal support for companies without in-house counsel: vendor and customer agreements, employment documentation, compliance review, and the routine matters that keep a business moving forward.</p>
+        <span class="area-more" aria-hidden="true">Read more →</span>
       </div>
       <div class="area">
         <svg class="area-icon"><use href="#icon-column"/></svg>
         <div class="area-num">III. Corporate</div>
-        <h3>Corporate &amp; Business</h3>
+        <h3><a href="/corporate-business-law">Corporate &amp; Business</a></h3>
         <p>Entity formation, governance, shareholder and operating agreements, mergers and acquisitions, commercial lending, contract drafting and negotiation, and general business counsel across the corporate lifecycle.</p>
+        <span class="area-more" aria-hidden="true">Read more →</span>
       </div>
       <div class="area">
         <svg class="area-icon"><use href="#icon-arch"/></svg>
         <div class="area-num">IV. Real Estate</div>
-        <h3>Commercial Real Estate</h3>
-        <p>Purchase and sale, leasing, financing, 1031 exchanges, development matters, and real estate holdings structuring — drawing on years of in-house operating experience.</p>
+        <h3><a href="/commercial-real-estate">Commercial Real Estate</a></h3>
+        <p>Purchase and sale, leasing, financing, 1031 exchanges, development matters, and real estate holdings structuring, drawing on years of in-house operating experience.</p>
+        <span class="area-more" aria-hidden="true">Read more →</span>
       </div>
     </div>
   </div>
@@ -1162,7 +1197,7 @@
     <svg class="letterpress-ornament"><use href="#fleuron"/></svg>
     <div class="testimonials-grid">
       <div class="testimonial">
-        <p class="testimonial-quote">"What I value most about working with Todd is the clarity. He listens carefully, thinks through second-order consequences, and gives advice in plain language that I can actually act on."</p>
+        <p class="testimonial-quote">What I value most about working with Todd is the clarity. He listens carefully, thinks through second-order consequences, and gives advice in plain language that I can actually act on.</p>
         <div class="testimonial-attribution">
           <span class="attr-name">Michael Crumpler</span>
           <span class="attr-title">Chief Executive Officer<br>Credit Benchmark</span>
@@ -1170,7 +1205,7 @@
       </div>
       <div class="testimonial-divider" aria-hidden="true"></div>
       <div class="testimonial">
-        <p class="testimonial-quote">"Having Todd as my attorney has been one of the best business decisions I've made. He's responsive, speaks plainly, and treats small questions with the same seriousness as big ones. It's like having a partner-level attorney on call."</p>
+        <p class="testimonial-quote">Having Todd as my attorney has been one of the best business decisions I've made. He's responsive, speaks plainly, and treats small questions with the same seriousness as big ones. It's like having a partner-level attorney on call.</p>
         <div class="testimonial-attribution">
           <span class="attr-name">Dr. Robert T. Hoyle, DDS, PA</span>
           <span class="attr-title">Owner<br>Raleigh Family Dentistry</span>
@@ -1185,7 +1220,7 @@
 ===================================================================== -->
 <section class="about" id="about">
   <div class="wrap">
-    <div class="section-num">03 — Attorney</div>
+    <div class="section-num">03 · Attorney</div>
     <h2 class="section-title">C. Todd <em>Cammack.</em></h2>
     <div class="about-grid">
       <div>
@@ -1201,7 +1236,7 @@
       <div>
         <div class="about-body">
           <p>Todd Cammack practices corporate, business, and real estate law from Raleigh, North Carolina, representing business owners, operators, and leadership teams across the state.</p>
-          <p>He began his career as a finance attorney at Parker Poe in Raleigh, then left traditional practice to co-found a Raleigh-based commercial real estate company — an operator's perspective he now brings back to the counsel side of the table. The combination informs a practice oriented toward practical outcomes rather than procedural theater.</p>
+          <p>He began his career as a finance attorney at Parker Poe in Raleigh, then left traditional practice to co-found a Raleigh-based commercial real estate company, an operator's perspective he now brings back to the counsel side of the table. The combination informs a practice oriented toward practical outcomes rather than procedural theater.</p>
           <p>Todd graduated magna cum laude from North Carolina State University in 1998 with a degree in Business Administration, and received his Juris Doctor from the Wake Forest University School of Law in 2001.</p>
         </div>
 
@@ -1230,7 +1265,7 @@
 <section class="contact" id="contact">
   <div class="wrap">
     <svg class="contact-ornament"><use href="#crest"/></svg>
-    <div class="section-num">04 — Contact</div>
+    <div class="section-num">04 · Contact</div>
     <h2 class="section-title">Get in <em>touch.</em></h2>
     <div class="contact-grid">
       <div class="contact-method">
@@ -1247,7 +1282,7 @@
       </div>
     </div>
     <div class="contact-note-wrap">
-        <p class="contact-note">Initial calls are complimentary and typically last twenty to thirty minutes. We'll discuss the matter at a general level, determine fit, and — if we're a good match — outline next steps and fee arrangements before any engagement. Fee arrangements are hourly, flat-fee for defined projects, or a monthly retainer for ongoing outside general counsel work, agreed in writing before any engagement begins.</p> <div class="contact-form-wrap"> <style>.contact-form-wrap{margin-top:44px;max-width:720px}.contact-form-wrap h3{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:#d4a574;margin-bottom:24px}.cf-field{margin-bottom:18px}.cf-field label{display:block;font-family:'Work Sans',sans-serif;font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,238,226,.75);margin-bottom:8px}.cf-field input,.cf-field textarea{width:100%;padding:12px 14px;font-family:'EB Garamond',serif;font-size:17px;color:#151515;background:#F4EEE2;border:1px solid #c8bfac;border-radius:2px;box-sizing:border-box}.cf-field textarea{resize:vertical}.cf-submit{display:inline-block;padding:14px 32px;background:#B08D57;color:#142620;font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;border:1px solid #B08D57;cursor:pointer}.cf-submit:hover{background:transparent;color:#d4a574}.cf-disclaimer{margin-top:14px;font-family:'EB Garamond',serif;font-style:italic;font-size:14px;color:rgba(244,238,226,.6)}</style> <h3>Send a Message</h3> <form action="https://formsubmit.co/todd@ctcammacklaw.com" method="POST"> <input type="hidden" name="_subject" value="Website inquiry from ctcammacklaw.com"> <div class="cf-field"><label for="cf-name">Name *</label><input type="text" id="cf-name" name="name" required></div> <div class="cf-field"><label for="cf-email">Email *</label><input type="email" id="cf-email" name="email" required></div> <div class="cf-field"><label for="cf-phone">Phone</label><input type="tel" id="cf-phone" name="phone"></div> <div class="cf-field"><label for="cf-message">Message *</label><textarea id="cf-message" name="message" rows="5" required></textarea></div> <button type="submit" class="cf-submit">Send</button> </form> <p class="cf-disclaimer">Submitting this form does not create an attorney-client relationship.</p> </div>
+        <p class="contact-note">Initial calls are complimentary and typically last twenty to thirty minutes. We'll discuss the matter at a general level, determine fit, and, if we're a good match, outline next steps and fee arrangements before any engagement. Fee arrangements are hourly, flat-fee for defined projects, or a monthly retainer for ongoing outside general counsel work, agreed in writing before any engagement begins.</p> <div class="contact-form-wrap"> <style>.contact-form-wrap{margin-top:44px;max-width:720px}.contact-form-wrap h3{font-family:'Work Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:#d4a574;margin-bottom:24px}.cf-field{margin-bottom:18px}.cf-field label{display:block;font-family:'Work Sans',sans-serif;font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,238,226,.75);margin-bottom:8px}.cf-field input,.cf-field textarea{width:100%;padding:12px 14px;font-family:'EB Garamond',serif;font-size:17px;color:#151515;background:#F4EEE2;border:1px solid #c8bfac;border-radius:2px;box-sizing:border-box}.cf-field textarea{resize:vertical}.cf-submit{display:inline-block;padding:14px 32px;background:#B08D57;color:#142620;font-family:'Work Sans',sans-serif;font-size:13px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;border:1px solid #B08D57;cursor:pointer}.cf-submit:hover{background:transparent;color:#d4a574}.cf-disclaimer{margin-top:14px;font-family:'EB Garamond',serif;font-style:italic;font-size:14px;color:rgba(244,238,226,.6)}</style> <h3>Send a Message</h3> <form action="https://formsubmit.co/todd@ctcammacklaw.com" method="POST"> <input type="hidden" name="_subject" value="Website inquiry from ctcammacklaw.com"> <input type="hidden" name="_next" value="https://www.ctcammacklaw.com/thank-you"> <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true"> <div class="cf-field"><label for="cf-name">Name *</label><input type="text" id="cf-name" name="name" autocomplete="name" required></div> <div class="cf-row"><div class="cf-field"><label for="cf-email">Email *</label><input type="email" id="cf-email" name="email" autocomplete="email" required></div> <div class="cf-field"><label for="cf-phone">Phone</label><input type="tel" id="cf-phone" name="phone" autocomplete="tel"></div></div> <div class="cf-field"><label for="cf-message">Message *</label><textarea id="cf-message" name="message" rows="5" required></textarea></div> <button type="submit" class="cf-submit">Send</button> </form> <p class="cf-disclaimer">Submitting this form does not create an attorney-client relationship. Please do not include confidential information until an engagement is confirmed in writing.</p> </div>
     </div>
   </div>
 </section>
@@ -1255,9 +1290,11 @@
 <!-- =====================================================================
      FOOTER
 ===================================================================== -->
+</main>
 <footer>
   <div class="wrap">
     <svg class="footer-mark"><use href="#monogram"/></svg>
+    <div class="footer-services"><a href="/strategic-advisory">Strategic Advisory &amp; Consulting</a><a href="/outside-general-counsel">Outside General Counsel</a><a href="/corporate-business-law">Corporate &amp; Business</a><a href="/commercial-real-estate">Commercial Real Estate</a></div>
     <div class="footer-inner">
       <div class="footer-disclaimer">
         The Law Offices of C. Todd Cammack, PLLC. Licensed to practice law in the State of North Carolina. The information on this website is provided for general informational purposes only and does not constitute legal advice. Viewing this website or communicating through it does not create an attorney-client relationship. Prior results do not guarantee a similar outcome. Testimonials appearing on this site reflect the views of individual clients and are not a guarantee or prediction of the outcome of any legal matter. C. Todd Cammack is the lawyer responsible for the content of this website.<br><br>
